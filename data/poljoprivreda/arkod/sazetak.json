@@ -188,17 +188,17 @@
 "navodnjavano_ha": 3.6
 },
 "trenutno": {
-"parcela": 1939,
+"parcela": 1888,
 "ha": {
-"oranica": 5897.2,
-"livada": 46.0,
-"voćnjak": 35.9,
+"oranica": 5850.5,
+"livada": 45.9,
+"voćnjak": 35.4,
 "pašnjak": 21.4,
-"privremeno neodržavano": 14.8,
-"staklenik na oranici": 4.1,
-"ostalo": 3.0,
+"privremeno neodržavano": 19.4,
+"staklenik na oranici": 3.7,
+"ostalo": 0.8,
 "ostale trajne kulture": 0.4
 },
-"navodnjavano_ha": 3.4
+"navodnjavano_ha": 3.1
 }
 }
